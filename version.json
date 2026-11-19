@@ -7,7 +7,7 @@
     "Motor Clasificador: clasifica, contesta y remite con la IA del despacho.",
     "Vigía del correo: cada correo nuevo se descarga, clasifica y sube solo.",
     "Bases SQLite y Visor de procesos (aparte, con su instalador).",
-    "Configuración por juzgado y cuentas del equipo.",
+    "Configuración por juzgado y cuentas del equipo; la licencia se amplía sola al publicarse.",
     "Esta versión se instala con el instalador."
   ],
   "apps": {
@@ -48,9 +48,9 @@
   },
   "unificada": {
     "archivo": "JusticiaVirtual.exe",
-    "bytes": 110517248,
-    "sha256": "6240a726322d033c6b70940b1b9efeca724ddc033d0c1936a84853ddb79e6b7f",
-    "firma": "6OKsvVj/+T69Jh3xPu4MY2FuTD60rjN8du7I4m8j2juYkbzMSwW7kKlM0SE+rxCPOzqruK9IDx3E9qUDnBz8AQ==",
+    "bytes": 110518784,
+    "sha256": "46ab59640563074c318e72e9c63818162554acdb2895f2a9eb60fe6759e6d59f",
+    "firma": "bpWq3YWSzwBnS90dU5etsYfcroCs8DPQJm0c2Vm4d5Dy24ScVyz5fy2kfCCF1ut4ZDYn6tRqGnYRO39xBhPcBQ==",
     "url": "https://github.com/jeysonvelasquez51-glitch/jv-herramientas/releases/download/v3.0.0/JusticiaVirtual.exe",
     "atajos": {
       "DM": "--memoriales",
