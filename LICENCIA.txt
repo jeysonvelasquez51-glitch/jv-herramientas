@@ -7,17 +7,44 @@ usted acepta los siguientes términos.
 
 1. OBJETO
    "Justicia Virtual · LegalTools" es una suite de utilidades de apoyo a la
-   gestión documental y de correo electrónico para despachos judiciales.
-   Incluye, entre otras:
+   gestión documental y de correo electrónico para despachos judiciales. Es
+   un solo programa con varios módulos; cada equipo abre los que su licencia
+   incluye (numeral 2):
      •  Descargar Memoriales (DM): descarga como .msg los correos de Microsoft
         Outlook (con filtros por estado/carpeta/categoría), permite marcarlos y,
         si se indica, los procesa a memoriales en PDF (cuerpo + adjuntos +
         documentos de portales enlazados).
-     •  Cargador SGDE (CS): sube memoriales y demandas completas al Sistema de
-        Gestión Documental Electrónica (Alfresco SGDE) de la Rama Judicial,
-        crea la estructura del expediente y marca el correo de origen.
+     •  Motor Clasificador (MC): lee cada memorial, propone su categoría y sus
+        datos con la ayuda de la inteligencia artificial del despacho (numeral
+        4), ubica el proceso al que corresponde en la base del juzgado y lo
+        nombra según el protocolo. Según los flujos que configure el despacho,
+        también contesta solicitudes (número de radicado, enlace del
+        expediente, autos ya proferidos), remite por competencia lo que es de
+        otro despacho y deja la constancia de cada contestación.
      •  Organizador de Demandas (OD): convierte y organiza correos .msg en
         PDF (Acta, Escrito y anexos) y los clasifica por radicado.
+     •  Cargar Expediente (CE, antes «Cargador SGDE»): sube memoriales y
+        demandas completas al Sistema de Gestión Documental Electrónica
+        (Alfresco SGDE) de la Rama Judicial o, si el expediente no está allí, a
+        su carpeta de SharePoint/OneDrive; crea la estructura del expediente
+        cuando falta y marca el correo de origen.
+     •  Elaboración de Oficios (EO): elabora los oficios del despacho en Word o
+        PDF, sin firma, con consecutivo, y lleva su estado hasta que se remiten
+        y se suben al expediente.
+     •  Bases SQLite (BS): arma la base de procesos, tutelas e incidentes del
+        juzgado a partir de sus libros, su carpeta de expedientes y las
+        consultas públicas de la Rama Judicial; deja en «Por decidir» solo lo
+        que no se resuelve por regla, y publica la base para el Visor de
+        procesos. Una base la publica UN solo equipo (el principal); los demás
+        equipos del despacho trabajan sobre su copia y sus cambios se
+        integran en la siguiente publicación.
+     •  Vigía del correo: con la suite abierta, trabaja cada correo nuevo del
+        buzón del juzgado por la misma cadena (descargar, clasificar, subir) y
+        puede avisar al celular de lo urgente (numeral 4).
+     •  Visor de procesos: programa aparte, con su propio instalador, para
+        consultar la base del juzgado desde los equipos del despacho; sus
+        archivos van cifrados y solo los abren las invitaciones que da el
+        despacho.
    El software se entrega "tal cual", para uso interno del usuario y su
    despacho.
 
@@ -64,6 +91,16 @@ usted acepta los siguientes términos.
    Cambiar de equipo requiere una licencia nueva. Reinstalar Windows o cambiar
    el disco duro NO invalida la licencia existente.
 
+   MÓDULOS. La licencia indica qué módulos se contratan. Los demás se ven en
+   la suite pero no abren. Agregar o quitar módulos requiere una licencia
+   nueva para el mismo equipo.
+
+   CUENTAS DEL EQUIPO. La primera persona que entra a la suite en un equipo es
+   su administrador: da de alta a las demás y decide qué módulos usa cada una.
+   La suite se configura por juzgado (código del despacho, cuenta del SGDE y
+   sesión de Microsoft del juzgado), y cada despacho trabaja SOLO con sus
+   propios datos y credenciales.
+
    ACCESO LEGÍTIMO. El usuario declara que dispone de autorización para acceder
    a las cuentas de correo, portales y sistemas con los que utiliza las
    herramientas, y que su uso se enmarca en las funciones de su despacho. Las
@@ -72,8 +109,12 @@ usted acepta los siguientes términos.
 
 3. REQUISITOS Y COMPONENTES DE TERCEROS
    Algunas herramientas requieren Microsoft Outlook (versión de escritorio)
-   instalado y configurado; el Cargador SGDE requiere además conexión al
-   servidor de la Rama Judicial. Las herramientas utilizan componentes de
+   instalado y configurado; Cargar Expediente requiere además conexión al
+   servidor de la Rama Judicial. El Motor Clasificador, la subida a
+   SharePoint/OneDrive y las contestaciones requieren la sesión de Microsoft
+   365 del juzgado, que el despacho registra en la configuración. El Visor de
+   procesos usa el componente WebView2 de Microsoft, incluido en Windows 10/11.
+   Las herramientas utilizan componentes de
    terceros de código abierto que el instalador puede descargar e instalar por
    usted si no están presentes:
      •  Ghostscript (AGPL)         — compresión y normalización de PDF.
@@ -102,9 +143,22 @@ usted acepta los siguientes términos.
 
 4. PRIVACIDAD Y CONEXIONES A INTERNET
    El PROCESAMIENTO es local: los correos, demandas y archivos permanecen en el
-   equipo y en las carpetas que el usuario elija. El software NO envía a
-   terceros el contenido de los correos, los documentos ni los datos de los
-   expedientes, ni recoge estadísticas de uso.
+   equipo y en las carpetas que el usuario elija. Las bases que la suite arma
+   (índice de expedientes del juzgado, registro de clasificaciones y
+   respuestas, base del Visor de procesos) quedan en el equipo o en la carpeta
+   compartida del despacho, y las del Visor van cifradas. El autor no recibe
+   el contenido de los correos, los documentos ni los datos de los
+   expedientes, y el software no recoge estadísticas de uso.
+
+   INTELIGENCIA ARTIFICIAL. El Motor Clasificador le pasa el texto de cada
+   memorial a la inteligencia artificial del despacho: Microsoft 365 Copilot,
+   con la sesión de Microsoft del propio juzgado y en chat temporal. Ese texto
+   sale del equipo hacia Microsoft 365, el servicio que la Rama Judicial
+   pone a disposición del despacho, y se rige por las condiciones de ese
+   servicio. No se envía a ningún otro proveedor. La IA solo PROPONE
+   (categoría, datos, cuaderno): el radicado lo decide la herramienta con la
+   base del juzgado y, cuando no hay certeza, el documento queda para
+   revisión.
 
    Las herramientas SÍ realizan estas conexiones salientes:
      •  A github.com, para comprobar si hay una versión nueva del programa o del
@@ -112,7 +166,34 @@ usted acepta los siguientes términos.
         del archivo; no se transmite información del equipo ni del usuario.
      •  A los portales web enlazados en los correos, cuando el usuario pide
         descargar sus documentos.
-     •  Al servidor de la Rama Judicial (Alfresco SGDE), al subir documentos.
+     •  Al servidor de la Rama Judicial (Alfresco SGDE), al subir documentos o
+        compartir un expediente.
+     •  A Microsoft 365 del juzgado (Copilot, SharePoint y OneDrive): para
+        clasificar, para subir documentos y para compartir un expediente con
+        quien lo pidió y está autorizado, con el plazo de vigencia que fije el
+        despacho.
+     •  A las consultas públicas de la Rama Judicial y de otras entidades
+        (Publicaciones Procesales, portal histórico de estados, RUES y
+        Procuraduría), para completar la base del juzgado con los estados
+        publicados y los datos de las partes. Solo se envía el número de
+        radicación, el nombre o la identificación que se consulta.
+     •  A ntfy.sh, solo si el despacho activa las alertas del vigía: se envía
+        el TIPO de aviso (por ejemplo, «tutela nueva») a un canal que el
+        despacho genera, nunca el contenido de los correos ni de los
+        documentos.
+     •  A las consultas públicas de procesos de la Rama Judicial (Consulta
+        Nacional Unificada y Justicia XXI), para saber dónde está un proceso o
+        cuáles son sus actuaciones. A esas consultas solo va el número de
+        radicación.
+
+   CORREOS QUE ENVÍA LA SUITE. Cuando el despacho lo configura, el Motor
+   Clasificador envía, desde el buzón del juzgado:
+     •  las contestaciones a las solicitudes;
+     •  los reenvíos a otros despachos, con copia a quien escribió.
+   Lo hace con el Outlook del propio equipo y deja la constancia de cada
+   envío. Qué se contesta solo y qué queda en borrador para revisión lo decide
+   el despacho en la configuración de cada flujo.
+
    El bloqueo de estas conexiones en la red del despacho tiene efectos
    distintos según de cuál se trate:
      •  Sin acceso a github.com, las herramientas funcionan con normalidad;
@@ -120,14 +201,22 @@ usted acepta los siguientes términos.
         vencimiento, la renovación deberá instalarse a mano.
      •  Sin acceso a los portales, Descargar Memoriales no podrá obtener los
         documentos enlazados en los correos.
-     •  Sin acceso al servidor de la Rama Judicial, el Cargador SGDE no podrá
-        subir documentos.
+     •  Sin acceso al servidor de la Rama Judicial, Cargar Expediente no podrá
+        subir documentos al SGDE.
+     •  Sin acceso a Microsoft 365, el Motor Clasificador no podrá usar la IA,
+        y no se podrá subir a SharePoint/OneDrive ni compartir expedientes.
+     •  Sin acceso a las consultas de procesos, las remisiones por competencia
+        quedan para revisión.
+     •  Sin acceso a ntfy.sh, el vigía sigue trabajando; solo no llegan los
+        avisos al celular.
 
    TRATAMIENTO DE DATOS PERSONALES. Los expedientes que el usuario procesa
    pueden contener datos personales, pero el autor NO es responsable ni
    encargado de su tratamiento: el software se ejecuta en el equipo del usuario
-   y los datos no salen de él, salvo hacia los repositorios de la propia Rama
-   Judicial cuando el usuario lo ordena. El autor no accede a esos datos, no los
+   y los datos no salen de él, salvo hacia los servicios de la propia Rama
+   Judicial o del despacho que se describen en este numeral (SGDE, Microsoft
+   365 del juzgado y los destinatarios de sus correos), cuando el usuario lo
+   ordena o lo configura. El autor no accede a esos datos, no los
    almacena y no opera servidor alguno donde puedan reposar. El responsable del
    tratamiento sigue siendo el despacho, conforme a la Ley 1581 de 2012.
 
@@ -147,9 +236,10 @@ usted acepta los siguientes términos.
 
    La garantía no cubre:
      •  el uso del software fuera de lo previsto en este acuerdo;
-     •  fallos originados en componentes de terceros (Ghostscript, Tesseract,
-        ffmpeg, Microsoft Edge, Microsoft Outlook o el servidor de la Rama
-        Judicial), que se rigen por sus propias condiciones;
+     •  fallos originados en componentes o servicios de terceros (Ghostscript,
+        Tesseract, ffmpeg, Microsoft Edge, Microsoft Outlook, Microsoft 365 y
+        Copilot, el servidor de la Rama Judicial o sus consultas de procesos),
+        que se rigen por sus propias condiciones;
      •  resultados derivados de datos de entrada incorrectos o incompletos
         suministrados por el usuario.
 
@@ -159,6 +249,12 @@ usted acepta los siguientes términos.
    incorporarlos a un expediente o remitirlos, y conservar respaldo de los
    archivos de origen. El autor recomienda expresamente no suprimir los correos
    ni los archivos originales hasta haber verificado el resultado.
+
+   Lo mismo vale para lo que propone la inteligencia artificial y para las
+   contestaciones y remisiones automáticas. El despacho decide qué flujos se
+   contestan solos, y responde por lo que la suite envía en su nombre con esa
+   configuración. Mientras no tenga certeza de un flujo, puede dejarlo en
+   borrador para revisarlo.
 
 6. LIMITACIÓN DE RESPONSABILIDAD
    El autor responderá por los perjuicios directos que se acrediten y que sean

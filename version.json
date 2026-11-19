@@ -1,9 +1,14 @@
 {
-  "version": "2.2.1",
-  "tag": "v2.2.1",
-  "requiere_instalador": false,
+  "version": "3.0.0",
+  "tag": "v3.0.0",
+  "requiere_instalador": true,
   "notas": [
-    "Correcciones de fallos que solo se manifestaban en la version compilada."
+    "Un solo programa con todos los módulos: DM, MC, OD, CE, EO y BS (Bases SQLite).",
+    "Motor Clasificador: clasifica, contesta y remite con la IA del despacho.",
+    "Vigía del correo: cada correo nuevo se descarga, clasifica y sube solo.",
+    "Bases SQLite y Visor de procesos (aparte, con su instalador).",
+    "Configuración por juzgado y cuentas del equipo.",
+    "Esta versión se instala con el instalador."
   ],
   "apps": {
     "DM": {
@@ -40,5 +45,17 @@
     "sha256": "c8a3c4a3397363166f94ed7ec89f6855124a427e572a8accac0c91b173c4fa49",
     "firma": "ocjqmVvyGIAKw5LcBlFn3mSGvbpPpwhHvd2mtAmV1kFqAl+X2XQ9o1olPbcytksoZhuaD3CVZ3fiUyCKpRa9AQ==",
     "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/JusticiaVirtual-Instalador.exe"
+  },
+  "unificada": {
+    "archivo": "JusticiaVirtual.exe",
+    "bytes": 110517248,
+    "sha256": "6240a726322d033c6b70940b1b9efeca724ddc033d0c1936a84853ddb79e6b7f",
+    "firma": "6OKsvVj/+T69Jh3xPu4MY2FuTD60rjN8du7I4m8j2juYkbzMSwW7kKlM0SE+rxCPOzqruK9IDx3E9qUDnBz8AQ==",
+    "url": "https://github.com/jeysonvelasquez51-glitch/jv-herramientas/releases/download/v3.0.0/JusticiaVirtual.exe",
+    "atajos": {
+      "DM": "--memoriales",
+      "OD": "--demandas",
+      "CS": "--cargador"
+    }
   }
 }
