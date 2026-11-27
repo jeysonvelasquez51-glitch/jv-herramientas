@@ -1,6 +1,51 @@
 NOVEDADES  —  Justicia Virtual · LegalTools  (suite 3.0.0)
 =========================================================
 
+ENTRAR SIN CONEXIÓN CUANDO EL SGDE FALLA
+--------------------------------------------------------
+Si el SGDE no valida la contraseña (o no responde), se entra sin conexión con
+la contraseña de la última entrada válida de ESA cuenta (de los últimos 7
+días). Sale un aviso: hasta que el SGDE la valide, los expedientes del SGDE no
+se pueden abrir (los de la nube sí). La suite reintenta sola cada minuto y
+avisa cuando ya se puede. Lo mismo en el Visor de procesos.
+
+
+«POR DECIDIR» MÁS CLARO
+--------------------------------------------------------
+   -  Ya no muestra lo que una regla resolvió («Solo revisar»): queda como
+      registro, porque no hay nada que decidir.
+   -  Una fila guardada solo con una nota sale de «Falta decidir».
+   -  «Dónde mirarlo» dice el libro, la hoja y la fila de la base del
+      juzgado de donde salió el dato.
+   -  Las compensaciones en duda quedan en un solo PDF, y cada fila dice qué
+      constancia mirar y en qué página.
+   -  Se resuelven solos el radicado que la Rama da como «registrado por
+      error» y la cédula con dos documentos pegados (cuando se puede saber
+      cuál es).
+
+
+ESTADOS Y LISTADOS
+--------------------------------------------------------
+   -  La vista Estados muestra solo lo publicado: los registros del juzgado
+      que el listado oficial no trae quedan en el historial del proceso, y lo
+      de la hoja de secretaría va a memoriales u oficios.
+   -  «Origen» dice el libro y la hoja de la base de donde salió.
+   -  La recepción de un memorial se une con el memorial del mismo día.
+   -  Cada fila de los listados se cruza por número Y partes; lo que no cuadra
+      se verifica en la Rama y, si hace falta, en el expediente.
+
+
+BASE DEL JUZGADO: ENTREGA
+--------------------------------------------------------
+La base puede llegar «en desarrollo»: se usa, pero todavía no se regenera ni
+saca la foto desde el juzgado. Cuando se libera, el equipo principal del
+juzgado la recibe sola y desde ahí la edita y saca la foto diaria.
+
+
+
+LA SUITE UNIFICADA
+=========================================================
+
 Esta entrega reúne las herramientas en UN SOLO PROGRAMA, la suite, con sus
 módulos. Las herramientas sueltas (Descargar Memoriales, Organizador de
 Demandas y Cargador SGDE 2.2.1) dejan de actualizarse: todo lo que hacían

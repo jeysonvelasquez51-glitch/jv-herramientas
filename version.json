@@ -1,61 +1,191 @@
 {
   "version": "3.0.0",
   "tag": "v3.0.0",
-  "requiere_instalador": true,
+  "requiere_instalador": false,
   "notas": [
     "Un solo programa con todos los módulos: DM, MC, OD, CE, EO y BS (Bases SQLite).",
-    "Motor Clasificador: clasifica, contesta y remite con la IA del despacho.",
-    "Vigía del correo: cada correo nuevo se descarga, clasifica y sube solo.",
-    "Bases SQLite y Visor de procesos (aparte, con su instalador).",
-    "Configuración por juzgado y cuentas del equipo; la licencia se amplía sola al publicarse.",
-    "Esta versión se instala con el instalador."
+    "Entrada sin conexión cuando el SGDE falla, con aviso y sin abrir expedientes del SGDE hasta validar.",
+    "«Por decidir» más claro: sin «Solo revisar», con la base de origen y compensaciones en un PDF.",
+    "Estados solo con lo publicado; listados cruzados por número y partes y verificados con la Rama.",
+    "Las herramientas sueltas 2.2.1 pasan solas a la suite con el instalador."
   ],
   "apps": {
     "DM": {
-      "archivo": "DescargarMemoriales.exe",
-      "bytes": 90462208,
-      "sha256": "08322ff0e3d5843cea4bd78deadcb13da5a8fc5ad623f05892e6b20d55ca0fe8",
-      "firma": "WojKKXBJgwMRUSWhPUvuzVsSjQnMrSCXy+M6iCQSSgZN9tzdpI3LUdm9iToAEg0Dr7dOREvrnQEXchICWLb/Cw==",
       "nombre": "Descargar Memoriales",
-      "detalle": "Descarga como .msg los correos de Outlook (por estado, carpeta o categoría) y los convierte en memoriales PDF: cuerpo, adjuntos y documentos de portales, unificados y en orden.\n\nUsa Microsoft Edge para los portales, que ya viene con Windows.",
-      "url": "https://github.com/jeysonvelasquez51-glitch/jv-herramientas/releases/download/v2.2.1/DescargarMemoriales.exe"
+      "detalle": "Descarga los correos de Outlook y los convierte en memoriales PDF: cuerpo, adjuntos y documentos de portales, unificados y en orden.\n\nUsa Microsoft Edge para los portales, que ya viene con Windows.",
+      "archivo": "DescargarMemoriales.exe",
+      "acceso": "Descargar Memoriales",
+      "bytes": 801104,
+      "sha256": "39eec0fb4d8378fb283a3cf837ac6486777537dedc5f3038f1a440c847149938",
+      "firma": "YkGD3x/eYb5/ggRg0drBbzr/cH0s8ozO+NT4zCz5Cy8zc5pNSlztbLAAL1dSs6urNpU4BWOGauOrTfdt+VmrCA==",
+      "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/JusticiaVirtual-Instalador.exe"
+    },
+    "MC": {
+      "nombre": "Motor Clasificador",
+      "detalle": "Clasifica los memoriales con la IA del despacho, prepara las respuestas y los remite. Con el vigía, cada correo nuevo se descarga, clasifica y sube solo.\n\nPaquete de expansión (con BS); requiere el básico."
     },
     "OD": {
-      "archivo": "OrganizadorDemandas.exe",
-      "bytes": 62068224,
-      "sha256": "2c6b66646f5a4bd82d2d9740ea65bc7e20c378823bb6141c8f6d35e218967770",
-      "firma": "rPO+/h+ziVzWojZQozl+gaounyvRYztaZMP/YTvwo93x6CGnIkbKT66VY28YC8WE1BdoON84oz44Lv/CECPvDA==",
       "nombre": "Organizador de Demandas",
-      "detalle": "Convierte los .msg de reparto en el expediente: un PDF por demanda, cuadernos canonizados y el radicado aplicado desde el Excel de reparto.\n\nGhostscript y Tesseract solo si activa compresión u OCR.",
-      "url": "https://github.com/jeysonvelasquez51-glitch/jv-herramientas/releases/download/v2.2.1/OrganizadorDemandas.exe"
+      "detalle": "Convierte los correos de reparto en el expediente: un PDF por demanda, cuadernos canonizados y el radicado aplicado desde el Excel de reparto.\n\nGhostscript y Tesseract solo si activa compresión u OCR.",
+      "archivo": "OrganizadorDemandas.exe",
+      "acceso": "Organizador de Demandas",
+      "bytes": 801104,
+      "sha256": "39eec0fb4d8378fb283a3cf837ac6486777537dedc5f3038f1a440c847149938",
+      "firma": "YkGD3x/eYb5/ggRg0drBbzr/cH0s8ozO+NT4zCz5Cy8zc5pNSlztbLAAL1dSs6urNpU4BWOGauOrTfdt+VmrCA==",
+      "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/JusticiaVirtual-Instalador.exe"
+    },
+    "CE": {
+      "nombre": "Cargar Expediente",
+      "detalle": "Sube memoriales y demandas completas al SGDE de la Rama Judicial con sus metadatos, y marca en Outlook los correos ya tramitados.\n\nNecesita sus credenciales del SGDE."
+    },
+    "EO": {
+      "nombre": "Elaboración de Oficios",
+      "detalle": "Elabora los oficios del juzgado con su consecutivo compartido."
+    },
+    "BS": {
+      "nombre": "Bases SQLite",
+      "detalle": "La base de procesos del juzgado: la construye, la mantiene al día y publica la foto diaria que consulta el Visor de procesos (que se instala aparte).\n\nPaquete de expansión (con MC); requiere el básico."
     },
     "CS": {
-      "archivo": "CargadorSGDE.exe",
-      "bytes": 33222144,
-      "sha256": "cf9f7f4b2abf7925e5d909fb5f7fc51ebc1ac3599c75c0a22b314e6860603805",
-      "firma": "oZUX01jwbPxgnLN+Wli8+25rIMbisU1RAH+ush0g0HTk4igfKwknxMNbgT9d6D9PTnVIvtLKFoc0BMBBQrG1Cw==",
       "nombre": "Cargador SGDE",
-      "detalle": "Sube memoriales y demandas completas a Alfresco (SGDE de la Rama Judicial) con sus metadatos, y marca en Outlook los correos ya tramitados.\n\nNecesita sus credenciales del SGDE.",
-      "url": "https://github.com/jeysonvelasquez51-glitch/jv-herramientas/releases/download/v2.2.1/CargadorSGDE.exe"
+      "archivo": "CargadorSGDE.exe",
+      "acceso": "Cargador SGDE",
+      "bytes": 801104,
+      "sha256": "39eec0fb4d8378fb283a3cf837ac6486777537dedc5f3038f1a440c847149938",
+      "firma": "YkGD3x/eYb5/ggRg0drBbzr/cH0s8ozO+NT4zCz5Cy8zc5pNSlztbLAAL1dSs6urNpU4BWOGauOrTfdt+VmrCA==",
+      "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/JusticiaVirtual-Instalador.exe",
+      "oculta": true
     }
   },
   "instalador": {
     "archivo": "JusticiaVirtual-Instalador.exe",
-    "bytes": 765259,
-    "sha256": "c8a3c4a3397363166f94ed7ec89f6855124a427e572a8accac0c91b173c4fa49",
-    "firma": "ocjqmVvyGIAKw5LcBlFn3mSGvbpPpwhHvd2mtAmV1kFqAl+X2XQ9o1olPbcytksoZhuaD3CVZ3fiUyCKpRa9AQ==",
+    "bytes": 801104,
+    "sha256": "39eec0fb4d8378fb283a3cf837ac6486777537dedc5f3038f1a440c847149938",
+    "firma": "YkGD3x/eYb5/ggRg0drBbzr/cH0s8ozO+NT4zCz5Cy8zc5pNSlztbLAAL1dSs6urNpU4BWOGauOrTfdt+VmrCA==",
     "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/JusticiaVirtual-Instalador.exe"
   },
   "unificada": {
     "archivo": "JusticiaVirtual.exe",
-    "bytes": 110518784,
-    "sha256": "46ab59640563074c318e72e9c63818162554acdb2895f2a9eb60fe6759e6d59f",
-    "firma": "bpWq3YWSzwBnS90dU5etsYfcroCs8DPQJm0c2Vm4d5Dy24ScVyz5fy2kfCCF1ut4ZDYn6tRqGnYRO39xBhPcBQ==",
+    "bytes": 113499136,
+    "sha256": "d053220a7cedfc2de1b62477a1203d70bd6f42d7b75ab3c7ea185e7658730a01",
+    "firma": "M6Q5GZ5lZKn86M7PC/CP4OkSdTVZPO6TRB5fe1DM1ui+9CTYlQRJOFZzZu4sFXQnOjsf2B4Sj6Sk7MAfSymxDQ==",
     "url": "https://github.com/jeysonvelasquez51-glitch/jv-herramientas/releases/download/v3.0.0/JusticiaVirtual.exe",
+    "flet": "0.86.5",
     "atajos": {
       "DM": "--memoriales",
+      "MC": "--clasificador",
       "OD": "--demandas",
-      "CS": "--cargador"
+      "CE": "--cargador",
+      "EO": "--oficios",
+      "BS": "--bases"
     }
-  }
+  },
+  "chapas": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/chapas/",
+  "dependencias": [
+    {
+      "id": "flet",
+      "nombre": "Motor gráfico (Flet)",
+      "tarjeta": "Flet  ·  es lo que dibuja las ventanas de la suite",
+      "version": "0.86.5",
+      "tipo": "zip",
+      "url": "https://github.com/flet-dev/flet/releases/download/v{version}/flet-windows.zip",
+      "destino": "{PERFIL}\\.flet\\client\\flet-desktop-full-{version}",
+      "presente": [
+        "{destino}\\flet\\flet.exe"
+      ]
+    },
+    {
+      "id": "gs",
+      "nombre": "Ghostscript",
+      "tarjeta": "compresión de PDF  ·  lo usan Descargar Memoriales y Organizador",
+      "version": "10.07.0",
+      "tipo": "exe_admin",
+      "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10070/gs10070w64.exe",
+      "args": "/S",
+      "retirar": {
+        "nombre": "Ghostscript (compresión de PDF)",
+        "patron": "Ghostscript"
+      },
+      "presente": [
+        "{PF64}\\gs\\gs*\\bin\\gswin64c.exe",
+        "{PF}\\gs\\gs*\\bin\\gswin64c.exe"
+      ]
+    },
+    {
+      "id": "tess",
+      "nombre": "Tesseract (OCR)",
+      "tarjeta": "OCR  ·  saca el texto de los escaneados",
+      "version": "5.4.0.20240606",
+      "tipo": "exe_admin",
+      "url": "https://github.com/UB-Mannheim/tesseract/releases/download/v5.4.0.20240606/tesseract-ocr-w64-setup-5.4.0.20240606.exe",
+      "args": "/S",
+      "retirar": {
+        "nombre": "Tesseract y su idioma (OCR)",
+        "patron": "Tesseract"
+      },
+      "presente": [
+        "{PF64}\\Tesseract-OCR\\tesseract.exe",
+        "{PF}\\Tesseract-OCR\\tesseract.exe"
+      ],
+      "comprobar": [
+        "{PF64}\\Tesseract-OCR\\tesseract.exe"
+      ]
+    },
+    {
+      "id": "spa",
+      "nombre": "Idioma español del OCR",
+      "tarjeta": "para que Tesseract lea en español",
+      "version": "",
+      "tipo": "archivo_admin",
+      "url": "https://github.com/tesseract-ocr/tessdata/raw/main/spa.traineddata",
+      "destino": "{PF64}\\Tesseract-OCR\\tessdata\\spa.traineddata",
+      "presente": [
+        "{PF64}\\Tesseract-OCR\\tessdata\\spa.traineddata",
+        "{PF}\\Tesseract-OCR\\tessdata\\spa.traineddata"
+      ],
+      "comprobar": [
+        "{destino}"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "nombre": "ffmpeg (audio y vídeo)",
+      "tarjeta": "audio y vídeo del expediente",
+      "version": "",
+      "tipo": "zip_aplanar",
+      "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip",
+      "destino": "{INSTDIR}\\ffmpeg",
+      "presente": [
+        "{INSTDIR}\\ffmpeg\\bin\\ffmpeg.exe",
+        "{PF64}\\ffmpeg\\bin\\ffmpeg.exe",
+        "{PF}\\ffmpeg\\bin\\ffmpeg.exe"
+      ],
+      "comprobar": [
+        "{destino}\\bin\\ffmpeg.exe"
+      ]
+    }
+  ],
+  "textos": {
+    "bienvenida_titulo": "Bienvenido a la instalación de\nJusticia Virtual - LegalTools",
+    "bienvenida_texto": "Este asistente instalará las herramientas que elija y comprobará las dependencias que hagan falta.",
+    "bienvenida_aviso": "Se recomienda cerrar Outlook antes de continuar.",
+    "bienvenida_pie": "Pulse Siguiente para continuar o Cancelar para salir.",
+    "final_titulo": "Instalación completada",
+    "final_texto": "Justicia Virtual - LegalTools quedó instalado. Las herramientas avisarán solas cuando haya una versión nueva.",
+    "final_licencia": "Necesitará una licencia la primera vez que abra una herramienta.",
+    "final_incompleta_titulo": "Instalación incompleta",
+    "final_incompleta_texto": "Alguna herramienta no se pudo descargar o no superó la comprobación de su huella. Vuelva a ejecutar el instalador cuando tenga conexión estable.",
+    "final_pie": "Novedades y licencia se descargan de GitHub:\ncambian sin tocar el instalador.",
+    "desinstalar_retirara": "•  Las herramientas instaladas en:\n    {carpeta}\n•  Sus accesos directos del escritorio y del menú inicio.\n•  El ffmpeg que se instaló con la suite.",
+    "desinstalar_conservara": "•  Su licencia y sus datos, para que una reinstalación los encuentre.\n•  Ghostscript y Tesseract: son programas aparte, con su propia entrada en «Aplicaciones instaladas», y otros programas del equipo pueden estar usándolos.\n•  El motor gráfico, compartido con otras herramientas de Justicia Virtual.",
+    "desinstalar_aviso_retirar": "Lo que marque pedirá permiso de administrador; retírelo sólo si ningún otro programa depende de ello. El navegador se vuelve a descargar solo si hace falta.",
+    "desinstalar_aviso_cerrar": "Cierre las herramientas antes de continuar: si alguna está abierta, su archivo no se podrá borrar."
+  },
+  "parametros": {
+    "ligero_gb": 5,
+    "outlook_sync_meses": 12,
+    "outlook_ost_max_mb": 102400,
+    "outlook_ost_aviso_mb": 97280
+  },
+  "fondos": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/jv-herramientas/main/fondos/"
 }
