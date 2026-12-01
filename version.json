@@ -65,9 +65,9 @@
   },
   "unificada": {
     "archivo": "JusticiaVirtual.exe",
-    "bytes": 113516032,
-    "sha256": "ac1ebdb74f358f5c2ebec3c5c1732afeda5d4731a0929495e85852cde36e1da8",
-    "firma": "Bm6Y+99bFRBJMo/dnkHpYFUKwKOPa/ET/Q05eW2wWuhGoE8noWClbpbPppAR2k/R0qszcmD3P7ksZ8Fa8ly1Bw==",
+    "bytes": 113509376,
+    "sha256": "a786f72d9e98cbeae78fd548b63b1e68c829815e1a8d7dc0d83f72745a54c384",
+    "firma": "5V1gjzV81xDQDE2m9A0BRR1AFUa3102vGLoTYEo6Qo9D9/Ia1yr3JiJ8wo3yjHWDk5PUCrufbOYxxCa+q8lmDw==",
     "url": "https://github.com/jeysonvelasquez51-glitch/justicia-virtual/releases/download/v3.0.0/JusticiaVirtual.exe",
     "flet": "0.86.5",
     "atajos": {
