@@ -1,12 +1,9 @@
 {
-  "version": "3.0.0",
-  "tag": "v3.0.0",
+  "version": "3.0.1",
+  "tag": "v3.0.1",
   "requiere_instalador": false,
   "notas": [
-    "Abre en cualquier equipo (corregido el cierre inmediato en procesadores sin AVX-512)",
-    "Sin ventana blanca al abrir y nombre correcto en el diálogo de licencia",
-    "Los reintentos de la Rama ya no crean tareas programadas en Windows",
-    "Nueva casa: github.com/jeysonvelasquez51-glitch/justicia-virtual"
+    "3.0.1: MC más rápido y con menos IA, marcado en vivo, informes a pedido, base atada al equipo"
   ],
   "apps": {
     "DM": {
@@ -14,9 +11,9 @@
       "detalle": "Descarga los correos de Outlook y los convierte en memoriales PDF: cuerpo, adjuntos y documentos de portales, unificados y en orden.\n\nUsa Microsoft Edge para los portales, que ya viene con Windows.",
       "archivo": "DescargarMemoriales.exe",
       "acceso": "Descargar Memoriales",
-      "bytes": 801083,
-      "sha256": "73ea7f0248b5cef7b47b1d145f1079aff7dea98e3b7e73c0c3e2f8ccbc0e87d2",
-      "firma": "KwhJjm72YVhYEYHd8XlSUpdtJgjgs8xobUBf3NC+CS1ZnVF5q/qDQkRjGyiLqaDixE91tHWf/IczB6aKZuP5BA==",
+      "bytes": 801334,
+      "sha256": "d688bb99cd48ec950ca48a0616452854928a68435e96dcd0a9fb0fe39ebba009",
+      "firma": "QhkCyEyM0YaCnnAF22CFjbTTaEtIYW3toJloFAVrnboCfqTg7XqiqUn9MA47IvRjaJyfvvEAXxRdWMd0SCxLBQ==",
       "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/justicia-virtual/main/JusticiaVirtual-Instalador.exe"
     },
     "MC": {
@@ -28,9 +25,9 @@
       "detalle": "Convierte los correos de reparto en el expediente: un PDF por demanda, cuadernos canonizados y el radicado aplicado desde el Excel de reparto.\n\nGhostscript y Tesseract solo si activa compresión u OCR.",
       "archivo": "OrganizadorDemandas.exe",
       "acceso": "Organizador de Demandas",
-      "bytes": 801083,
-      "sha256": "73ea7f0248b5cef7b47b1d145f1079aff7dea98e3b7e73c0c3e2f8ccbc0e87d2",
-      "firma": "KwhJjm72YVhYEYHd8XlSUpdtJgjgs8xobUBf3NC+CS1ZnVF5q/qDQkRjGyiLqaDixE91tHWf/IczB6aKZuP5BA==",
+      "bytes": 801334,
+      "sha256": "d688bb99cd48ec950ca48a0616452854928a68435e96dcd0a9fb0fe39ebba009",
+      "firma": "QhkCyEyM0YaCnnAF22CFjbTTaEtIYW3toJloFAVrnboCfqTg7XqiqUn9MA47IvRjaJyfvvEAXxRdWMd0SCxLBQ==",
       "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/justicia-virtual/main/JusticiaVirtual-Instalador.exe"
     },
     "CE": {
@@ -49,26 +46,26 @@
       "nombre": "Cargador SGDE",
       "archivo": "CargadorSGDE.exe",
       "acceso": "Cargador SGDE",
-      "bytes": 801083,
-      "sha256": "73ea7f0248b5cef7b47b1d145f1079aff7dea98e3b7e73c0c3e2f8ccbc0e87d2",
-      "firma": "KwhJjm72YVhYEYHd8XlSUpdtJgjgs8xobUBf3NC+CS1ZnVF5q/qDQkRjGyiLqaDixE91tHWf/IczB6aKZuP5BA==",
+      "bytes": 801334,
+      "sha256": "d688bb99cd48ec950ca48a0616452854928a68435e96dcd0a9fb0fe39ebba009",
+      "firma": "QhkCyEyM0YaCnnAF22CFjbTTaEtIYW3toJloFAVrnboCfqTg7XqiqUn9MA47IvRjaJyfvvEAXxRdWMd0SCxLBQ==",
       "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/justicia-virtual/main/JusticiaVirtual-Instalador.exe",
       "oculta": true
     }
   },
   "instalador": {
     "archivo": "JusticiaVirtual-Instalador.exe",
-    "bytes": 801083,
-    "sha256": "73ea7f0248b5cef7b47b1d145f1079aff7dea98e3b7e73c0c3e2f8ccbc0e87d2",
-    "firma": "KwhJjm72YVhYEYHd8XlSUpdtJgjgs8xobUBf3NC+CS1ZnVF5q/qDQkRjGyiLqaDixE91tHWf/IczB6aKZuP5BA==",
+    "bytes": 801334,
+    "sha256": "d688bb99cd48ec950ca48a0616452854928a68435e96dcd0a9fb0fe39ebba009",
+    "firma": "QhkCyEyM0YaCnnAF22CFjbTTaEtIYW3toJloFAVrnboCfqTg7XqiqUn9MA47IvRjaJyfvvEAXxRdWMd0SCxLBQ==",
     "url": "https://raw.githubusercontent.com/jeysonvelasquez51-glitch/justicia-virtual/main/JusticiaVirtual-Instalador.exe"
   },
   "unificada": {
     "archivo": "JusticiaVirtual.exe",
-    "bytes": 113509376,
-    "sha256": "a786f72d9e98cbeae78fd548b63b1e68c829815e1a8d7dc0d83f72745a54c384",
-    "firma": "5V1gjzV81xDQDE2m9A0BRR1AFUa3102vGLoTYEo6Qo9D9/Ia1yr3JiJ8wo3yjHWDk5PUCrufbOYxxCa+q8lmDw==",
-    "url": "https://github.com/jeysonvelasquez51-glitch/justicia-virtual/releases/download/v3.0.0/JusticiaVirtual.exe",
+    "bytes": 115133440,
+    "sha256": "f0770cd007f7a11c5ef0f0411711d07d7eca9fd454bdc5f058a2cbf061f87218",
+    "firma": "V7zKdSz77mFOyxiOH9pgfgJtIEYdHe/A4xnGtQutZTj/iquG/FBe9madKucWxUsd5aMuaF9or+ZGZNXqCivcCQ==",
+    "url": "https://github.com/jeysonvelasquez51-glitch/justicia-virtual/releases/download/v3.0.1/JusticiaVirtual.exe",
     "flet": "0.86.5",
     "atajos": {
       "DM": "--memoriales",
